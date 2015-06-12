@@ -1,4 +1,4 @@
-**Click the tampermonkey icon
+**Click the tampermonkey icon**
 
 ![Clicked](http://i.imgur.com/5daDWzv.png)
 
